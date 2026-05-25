@@ -3,6 +3,100 @@ import React from 'react'
 
 const CHANGELOG = [
     {
+        version: "0.7.0",
+        date: "2026-05-26",
+        changes: [
+            // Tab actions
+            "Tab: Add Share action with optional is.gd link shortening",
+            "Tab: Add Copy Link action to saved tab menu",
+            "Tab: Unify edit form across dialog and command menu",
+            // Workspace
+            "Workspace: Add session management (open in new window / save window to workspace)",
+            "Workspace: Add configurable fixed Open Tabs panel with header controls",
+            "Workspace: Move filter/select controls to tabs header row",
+            // Kanban
+            "Kanban: Add multi-select support with batch actions",
+            // Command Menu
+            "Command Menu: Unify Add-to flow with description and URL editing",
+            "Command Menu: Redesign duplicate notification UX with inline banner expansion",
+            "Command Menu: Add icon preview and align edit form with workspace dialog",
+            // i18n & docs
+            "i18n: Add Chinese translations for workspace session flows",
+            "Docs: Add FEATURES.md feature registry with interaction conflict checklists",
+            // Fixes
+            "Fix: Resolve React console warnings",
+            "Fix: Apply prettier formatting to fix CI format check",
+            "Help Center: Remove MIT license display from About section",
+        ],
+    },
+    {
+        version: "0.6.0",
+        date: "2026-04-07",
+        changes: [
+            // Card system
+            "Card: Composition-based card component system refactor",
+            "Card: Unify card design between Tabs view and Kanban",
+            // Workspace
+            "Workspace: Add card archive functionality with improved edit dialog UX",
+            "Workspace: Improve main page UX with Impeccable design methodology",
+            "Workspace: Persist view mode preference (tabs/kanban)",
+            "Workspace: Restore EmptyCollectionState component for empty collections",
+            // Layout
+            "Layout: Enable true fullscreen by changing default sidebar variant",
+            // Command Menu
+            "Command Menu: Comprehensive UI optimization",
+            "Command Menu: Add Ctrl+E shortcut to edit saved tabs inline",
+            "Command Menu: Add tab lifecycle tracking for editing saved tabs",
+            "Command Menu: Add View Duplicates action for duplicate page detection",
+            "Command Menu: Auto-focus input when opened via Alt+Q",
+            "Command Menu: Unify subflow dialog heights with main menu",
+            // Settings
+            "Settings: Improve UI/UX based on design audit",
+            // Omnibox / Sync / PWA
+            "Omnibox: Add address bar search for saved tabs",
+            "Sync: Add web mode sync support",
+            "PWA: Add iOS PWA support for web version",
+            // Dev experience
+            "CI: Add DevContainer and E2E testing support",
+            "Deps: Add GitNexus code intelligence indexing",
+            // Fixes
+            "Fix: 10 failing sync E2E tests and improve test stability",
+            "Fix: Update Chrome Store URL with correct extension ID",
+        ],
+    },
+    {
+        version: "0.5.2",
+        date: "2026-03-05",
+        changes: [
+            "Command Menu: Enlarge dialog size by ~30% with responsive height",
+            "Fix: Resolve Shadow DOM issues in Alt+Q command menu (content script)",
+            "Fix: Add return true to messageListener to prevent premature port closure",
+        ],
+    },
+    {
+        version: "0.5.1",
+        date: "2026-03-02",
+        changes: [
+            "Fix: Resolve Alt+Q shortcut behavior on TabQ pages",
+        ],
+    },
+    {
+        version: "0.5.0",
+        date: "2026-02-28",
+        changes: [
+            "Sync: Implement unified sync architecture v2",
+        ],
+    },
+    {
+        version: "0.4.1",
+        date: "2026-01-26",
+        changes: [
+            "i18n: Add i18n support to Alt+Q command menu overlay",
+            "Fix: OAuth provider token capture for web deployment",
+            "Fix: Add SPA routing configuration for Vercel web deployment",
+        ],
+    },
+    {
         version: "0.4.0",
         date: "2026-01-26",
         changes: [
