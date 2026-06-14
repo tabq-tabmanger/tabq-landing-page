@@ -3,6 +3,56 @@ import React from 'react'
 
 const CHANGELOG = [
     {
+        version: "0.9.0-prerelease",
+        date: "2026-06-14",
+        changes: [
+            // Workspace & collections
+            "Collection: Unify rename + move-to-workspace into a single Edit modal",
+            "Workspace: Make \"Open in New Window\" button more prominent",
+            "Workspace: EmptyState no longer hides Open Tabs system group",
+            "Edit Tab: Stack workspace/collection vertically for full width",
+            // Sync
+            "Sync: Force Remote Priority in web mode for first-write safety",
+            // Command menu
+            "Command Menu: Isolate key events from page while palette is open",
+            "Opener Tracker: Propagate sourceSavedTabId through opener chain + edit-current-tab uplift",
+            // Design system
+            "Design: Empty-state component + radius hierarchy tokens",
+            "Design: Refine chart palette with tinted shadows",
+            "Design: Swap brand-position icons to Phosphor",
+            "Design: Enable OpenType features + tabular-nums globally",
+            // Fixes
+            "Fix: Help Center 500 in web mode",
+            "Fix: Multi-select action bar workspace dropdown not syncing on navigation",
+            "Fix: Layout config sidebar writes racing in IndexedDB",
+            "Fix: Surface router errors via console + dev stack trace",
+            // Tests & infra
+            "Tests: 30+ new E2E specs (sync race, save-window override, import-data, MultiSelect, sidebar/LayoutConfig, Settings, web-mode auth/account/workspace, card task list, edit aliases, kanban status, import bookmarks, command-menu bookmarks, etc.)",
+            "Docs: Document Vercel preview glob + chromiumapp.org pitfall for Supabase OAuth",
+        ],
+    },
+    {
+        version: "0.8.0",
+        date: "2026-06-04",
+        changes: [
+            // Workspace
+            "Workspace: Open Tabs scope setting (Current Window / All Windows)",
+            "Edit Tab: Move card between workspace/collection in the edit dialog",
+            // Tabs
+            "Tab: Remove Share button from saved tabs",
+            // CLI / sync
+            "CLI: Initial release of `tabq-cli` (gist-backed, device-flow auth)",
+            "CLI: Google Drive provider (OAuth loopback + drive.appdata)",
+            // Release / CI
+            "Release: Split release artifacts into webstore + selfhost zips",
+            "Tests: Clean up skipped E2E tests (12 → 4)",
+            // Docs
+            "Docs: Document webapp OAuth redirect + chromiumapp.org pitfall (Supabase)",
+            // Fixes
+            "Fix: Sync pnpm-lock.yaml with packages/cli/package.json (CI)",
+        ],
+    },
+    {
         version: "0.7.0",
         date: "2026-05-26",
         changes: [
