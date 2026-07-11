@@ -3,6 +3,30 @@ import React from 'react'
 
 const CHANGELOG = [
     {
+        version: "0.11.0",
+        date: "2026-07-11",
+        changes: [
+            "Tags view: Align tag columns with the Kanban board — consistent fixed-width columns, header divider, and card spacing across both views",
+            "First stable release consolidating the 0.9.x–0.10.x line (Tab tags + Tags view, compact cards, shared header controls)",
+        ],
+    },
+    {
+        version: "0.10.1",
+        date: "2026-07-06",
+        changes: [
+            "Tags view: Compact cards — drop the empty \"Click to add notes\" placeholder so cards aren't artificially tall",
+        ],
+    },
+    {
+        version: "0.10.0",
+        date: "2026-07-06",
+        changes: [
+            "Tags: Tab tags + dedicated Tags view — group tabs by tag into columns, multi-tag tabs appear in each column",
+            "Kanban: Align Filter + Select into a shared header row with the Tabs view",
+            "CI: Drop E2E from PR CI; run it on-demand via manual workflow_dispatch",
+        ],
+    },
+    {
         version: "0.9.0-prerelease",
         date: "2026-06-14",
         changes: [
