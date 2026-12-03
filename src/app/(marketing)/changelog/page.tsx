@@ -3,6 +3,77 @@ import React from 'react'
 
 const CHANGELOG = [
     {
+        version: "0.18.0",
+        date: "2026-12-02",
+        changes: [
+            "Sidebar IA: Split navigation into Saved vs Sources, added Home Show-All, unified terminology, and localized sign-in",
+            "Progress: Redesigned Progress page with Linear-style List and Board views",
+            "Resources: Added Live Browser Bookmarks manager with multi-select batch actions and drag-and-drop sorting/folder move",
+            "Resources: Added GitHub Stars sync and Xiaohongshu Web Favorites",
+            "Inbox: Create new workspaces and collections directly inside the organize menu",
+            "Performance: On-demand content script injection, progressive lists, typed sync RPC, and Chrome _favicon API routing",
+        ],
+    },
+    {
+        version: "0.17.1",
+        date: "2026-11-29",
+        changes: [
+            "Command Menu: Linear-style command palette redesign",
+        ],
+    },
+    {
+        version: "0.17.0",
+        date: "2026-11-29",
+        changes: [
+            "UI: Linear-style redesign and smooth drag-and-drop across all pages",
+            "Sync: Require diff comparison and confirmation before risky sync operations",
+            "Home: Persist drag-and-drop ordering for pinned pages",
+            "Inbox: Improved organize menus and unified suggestions",
+        ],
+    },
+    {
+        version: "0.16.1",
+        date: "2026-08-31",
+        changes: [
+            "Sync: Prompt GitHub reconnect cleanly after sync authentication failure",
+        ],
+    },
+    {
+        version: "0.16.0",
+        date: "2026-08-30",
+        changes: [
+            "Branding: Refreshed TabQ bluebird icon",
+            "Inbox: Completed end-to-end Inbox management flows",
+            "Archive: Added automatic archive cleanup",
+        ],
+    },
+    {
+        version: "0.15.0",
+        date: "2026-08-25",
+        changes: [
+            "History: Added visual Browser History Calendar",
+            "Home: Added Pin to Home across all page lists",
+            "Progress: Configurable in-progress status",
+            "Archive: Added archive filtering and auto-cleanup",
+        ],
+    },
+    {
+        version: "0.14.0",
+        date: "2026-08-24",
+        changes: [
+            "Architecture: Redesigned TabQ around Capture and Context",
+            "Workspace: Redesigned workspace list, Open Tabs panel, product navigation, and resource lists",
+        ],
+    },
+    {
+        version: "0.12.0",
+        date: "2026-08-22",
+        changes: [
+            "Auth & Sync: Replaced Supabase and hardened direct cloud sync",
+            "Command Menu: Prioritize recently focused pages and preserve keyboard navigation in Shadow DOM",
+        ],
+    },
+    {
         version: "0.11.0",
         date: "2026-07-11",
         changes: [

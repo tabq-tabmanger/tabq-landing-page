@@ -1,27 +1,27 @@
 import { Metadata } from "next";
 
 export const generateMetadata = ({
-    title = `TabQ - A Modern Tab Manager for Your Browser`,
-    description = `TabQ transforms your new tab page into a powerful command center. Organize your digital life with beautiful, customizable workspaces.`,
+    title = "TabQ — Your Personal Workspace Manager",
+    description = "Organize browser tabs into workspaces, collections, Kanban boards, and tags. Search anywhere with Alt+Q and sync privately through your own GitHub Gist or Google Drive.",
     image = "/thumbnail.png",
     icons = [
         {
             rel: "apple-touch-icon",
             sizes: "32x32",
-            url: "/apple-touch-icon.png"
+            url: "/apple-touch-icon.png",
         },
         {
             rel: "icon",
             sizes: "32x32",
-            url: "/favicon-32x32.png"
+            url: "/favicon-32x32.png",
         },
         {
             rel: "icon",
             sizes: "16x16",
-            url: "/favicon-16x16.png"
+            url: "/favicon-16x16.png",
         },
     ],
-    noIndex = false
+    noIndex = false,
 }: {
     title?: string;
     description?: string;
@@ -41,8 +41,6 @@ export const generateMetadata = ({
         title,
         description,
         ...(image && { card: "summary_large_image", images: [image] }),
-        creator: "@shreyassihasane",
     },
-    // metadataBase: new URL(process.env.APP_DOMAIN!),
     ...(noIndex && { robots: { index: false, follow: false } }),
 });

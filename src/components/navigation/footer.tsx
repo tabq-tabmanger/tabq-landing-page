@@ -1,79 +1,121 @@
-import Link from 'next/link';
-import { AnimationContainer, Icons } from "@/components"
-import { TextHoverEffect } from "@/components/ui/text-hover-effect"
+import Link from "next/link";
+import { TABQ_LINKS, TabQLogoMark } from "@/components/home/store-links";
 
 const Footer = () => {
     return (
-        <footer className="flex flex-col relative items-center justify-center border-t border-border pt-16 pb-8 md:pb-0 px-6 lg:px-8 w-full max-w-6xl mx-auto lg:pt-32 bg-[radial-gradient(35%_128px_at_50%_0%,theme(backgroundColor.white/8%),transparent)]">
-
-            <div className="absolute top-0 left-1/2 right-1/2 -translate-x-1/2 -translate-y-1/2 w-8 h-1.5 bg-foreground rounded-full"></div>
-
-            <div className="grid gap-8 xl:grid-cols-3 xl:gap-8 w-full">
-
-                <AnimationContainer delay={0.1}>
-                    <div className="flex flex-col items-start justify-start md:max-w-[200px]">
-                        <div className="flex items-start">
-                            <Icons.logo className="w-7 h-7" />
-                        </div>
-                        <p className="text-muted-foreground mt-4 text-sm text-start">
-                            Organize your tabs with ease.
+        <footer className="border-t border-border bg-background">
+            <div className="mx-auto w-full max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
+                <div className="grid grid-cols-2 gap-10 md:grid-cols-4">
+                    <div className="col-span-2 md:col-span-1">
+                        <Link href="/" className="inline-flex items-center gap-2.5">
+                            <TabQLogoMark className="h-6 w-6" />
+                            <span className="font-heading text-base font-semibold tracking-tight text-foreground">
+                                TabQ
+                            </span>
+                        </Link>
+                        <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted-foreground">
+                            Your personal workspace manager for browser tabs, collections, Kanban boards, and tags.
                         </p>
                     </div>
-                </AnimationContainer>
 
-                <div className="grid-cols-2 gap-8 grid mt-16 xl:col-span-2 xl:mt-0">
-                    <div className="md:grid md:grid-cols-2 md:gap-8">
-                        <AnimationContainer delay={0.2}>
-                            <div className="">
-                                <h3 className="text-base font-medium text-white">
-                                    Resources
-                                </h3>
-                                <ul className="mt-4 text-sm text-muted-foreground">
-                                    <li className="mt-2">
-                                        <Link href="/resources/help" className="hover:text-foreground transition-all duration-300">
-                                            Support
-                                        </Link>
-                                    </li>
-                                </ul>
-                            </div>
-                        </AnimationContainer>
-                        <AnimationContainer delay={0.3}>
-                            <div className="mt-10 md:mt-0 flex flex-col">
-                                <h3 className="text-base font-medium text-white">
-                                    Legal
-                                </h3>
-                                <ul className="mt-4 text-sm text-muted-foreground">
-                                    <li className="">
-                                        <Link href="/privacy" className="hover:text-foreground transition-all duration-300">
-                                            Privacy Policy
-                                        </Link>
-                                    </li>
-                                    <li className="mt-2">
-                                        <Link href="/terms" className="hover:text-foreground transition-all duration-300">
-                                            Terms of Service
-                                        </Link>
-                                    </li>
-                                </ul>
-                            </div>
-                        </AnimationContainer>
+                    <div>
+                        <h3 className="text-sm font-medium text-foreground">Product</h3>
+                        <ul className="mt-3 space-y-2.5 text-sm text-muted-foreground">
+                            <li>
+                                <Link
+                                    href={TABQ_LINKS.chrome}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="transition-colors hover:text-foreground"
+                                >
+                                    Chrome Extension
+                                </Link>
+                            </li>
+                            <li>
+                                <Link
+                                    href={TABQ_LINKS.edge}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="transition-colors hover:text-foreground"
+                                >
+                                    Edge Add-on
+                                </Link>
+                            </li>
+                            <li>
+                                <Link
+                                    href={TABQ_LINKS.webApp}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="transition-colors hover:text-foreground"
+                                >
+                                    Web App
+                                </Link>
+                            </li>
+                            <li>
+                                <Link
+                                    href="/changelog"
+                                    className="transition-colors hover:text-foreground"
+                                >
+                                    Changelog ({TABQ_LINKS.version})
+                                </Link>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 className="text-sm font-medium text-foreground">Resources</h3>
+                        <ul className="mt-3 space-y-2.5 text-sm text-muted-foreground">
+                            <li>
+                                <Link
+                                    href="/resources/help"
+                                    className="transition-colors hover:text-foreground"
+                                >
+                                    Help Center
+                                </Link>
+                            </li>
+                            <li>
+                                <Link
+                                    href={TABQ_LINKS.issues}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="transition-colors hover:text-foreground"
+                                >
+                                    Report an Issue
+                                </Link>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 className="text-sm font-medium text-foreground">Legal</h3>
+                        <ul className="mt-3 space-y-2.5 text-sm text-muted-foreground">
+                            <li>
+                                <Link
+                                    href="/privacy"
+                                    className="transition-colors hover:text-foreground"
+                                >
+                                    Privacy Policy
+                                </Link>
+                            </li>
+                            <li>
+                                <Link
+                                    href="/terms"
+                                    className="transition-colors hover:text-foreground"
+                                >
+                                    Terms of Service
+                                </Link>
+                            </li>
+                        </ul>
                     </div>
                 </div>
 
-            </div>
-
-            <div className="mt-8 border-t border-border/40 pt-4 md:pt-8 md:flex md:items-center md:justify-between w-full">
-                <AnimationContainer delay={0.6}>
-                    <p className="text-sm text-muted-foreground mt-8 md:mt-0">
-                        &copy; {new Date().getFullYear()} TabQ. All rights reserved.
-                    </p>
-                </AnimationContainer>
-            </div>
-
-            <div className="h-[20rem] lg:h-[20rem] hidden md:flex items-center justify-center">
-                <TextHoverEffect text="TABQ" />
+                <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-border/70 pt-6 text-xs text-muted-foreground sm:flex-row sm:items-center">
+                    <p>&copy; {new Date().getFullYear()} TabQ. All rights reserved.</p>
+                    <p>Local-first storage &middot; Sync via your own GitHub Gist or Google Drive</p>
+                </div>
             </div>
         </footer>
-    )
-}
+    );
+};
 
-export default Footer
+export default Footer;
